@@ -78,6 +78,3 @@ Six CSVs are read in memory. Four contain coded records for 400 reports, 669 ass
 
 Keep article PDFs, manuscripts, private inputs and generated files out of version control. Do not force-add ignored files. The workflow does not repeat searches or adjudicate original reports. Independent human assessment and final eligibility remain open. No permission to redistribute private material is implied.
 
-## Software reference
-
-The Matplotlib skill informed the plotting and export checks. Kassis et al. (2026), [Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents](https://arxiv.org/abs/2609.00065).
