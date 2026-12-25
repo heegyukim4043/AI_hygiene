@@ -1,0 +1,255 @@
+{
+  "TECH_400": [
+    [
+      "D",
+      26
+    ],
+    [
+      "C",
+      13
+    ],
+    [
+      "L",
+      21
+    ],
+    [
+      "X",
+      11
+    ],
+    [
+      "U",
+      329
+    ]
+  ],
+  "OFFER_WINDOWS_S": [
+    [
+      "Offer in Australia",
+      10,
+      15,
+      "Goods et al. (2019)"
+    ],
+    [
+      "Offer in Seoul",
+      60,
+      60,
+      "Chung (2025)"
+    ]
+  ],
+  "COMPLETION_MIN": [
+    [
+      "One 6 km delivery",
+      15,
+      20,
+      "Sun (2023)"
+    ],
+    [
+      "Three concurrent orders",
+      40,
+      40,
+      "Li (2025)"
+    ]
+  ],
+  "RULE_DEPTH": [
+    [
+      1,
+      27
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "PRIMARY_DEF": "S19_scale",
+  "SWEDEN_PR": [
+    [
+      "Moderate, crude",
+      1.56,
+      1.13,
+      2.15,
+      false
+    ],
+    [
+      "High, crude",
+      1.98,
+      1.31,
+      2.98,
+      false
+    ],
+    [
+      "Moderate, adjusted",
+      1.48,
+      1.07,
+      2.05,
+      true
+    ],
+    [
+      "High, adjusted",
+      1.92,
+      1.22,
+      3.01,
+      true
+    ]
+  ],
+  "TEAM": {
+    "workers": 317.0,
+    "teams": 72.0,
+    "alpha": 0.926,
+    "icc2": 0.144
+  },
+  "BURNOUT_OR": [
+    [
+      "Age and sex",
+      4.53,
+      1.8,
+      11.39
+    ],
+    [
+      "Add work conditions",
+      2.32,
+      0.84,
+      6.36
+    ]
+  ],
+  "CROWD": {
+    "n": 590.0,
+    "coef": 0.158,
+    "low": 0.056,
+    "high": 0.261,
+    "attrition": 54.3
+  },
+  "RIDERS_N": 466.0,
+  "RIDER_COEF": [
+    [
+      "Tracking-based\nevaluation",
+      0.183
+    ],
+    [
+      "Behavioural\nconstraints",
+      0.261
+    ],
+    [
+      "Standardised\nguidance",
+      -0.241
+    ]
+  ],
+  "D_RQ3": {
+    "reports": 20,
+    "opened": 14,
+    "held": 6,
+    "parts": [
+      [
+        "Access or instructions",
+        9
+      ],
+      [
+        "Exertion",
+        2
+      ],
+      [
+        "Service or training",
+        2
+      ],
+      [
+        "Site totals",
+        1
+      ]
+    ]
+  },
+  "SELECTION_TLX": [
+    [
+      "Human selection",
+      82.0
+    ],
+    [
+      "Robot assistance",
+      44.5
+    ]
+  ],
+  "INTERVALS": [
+    [
+      "Task 1",
+      0,
+      12
+    ],
+    [
+      "Task 2",
+      8,
+      20
+    ]
+  ],
+  "WINDOW_MIN": 60,
+  "CHECKS": {
+    "required": 100,
+    "observed": 90,
+    "omitted": 9
+  },
+  "WITH_ROWS": 32,
+  "OSH_PULSE_OR": [
+    [
+      "Per function",
+      1.07,
+      1.01,
+      1.13
+    ],
+    [
+      "Monitoring",
+      1.14,
+      1.01,
+      1.29
+    ],
+    [
+      "Task allocation",
+      1.04,
+      0.92,
+      1.17
+    ],
+    [
+      "Performance rating",
+      1.04,
+      0.92,
+      1.17
+    ]
+  ],
+  "ASSEMBLY": [
+    [
+      "You et al. (2025)",
+      1,
+      12,
+      8,
+      30,
+      4.4,
+      2.2
+    ],
+    [
+      "You and Ji (2025)",
+      2,
+      8,
+      5,
+      10,
+      4.56,
+      2.31
+    ]
+  ],
+  "outcomes": {
+    "health_only": 21,
+    "safety": 6
+  },
+  "design": {
+    "health_only": [
+      11,
+      2,
+      1,
+      7
+    ],
+    "safety": [
+      2,
+      1,
+      0,
+      1
+    ]
+  }
+}

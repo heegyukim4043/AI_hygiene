@@ -1,0 +1,12 @@
+display,scenario,total,health_only,safety,broad,restricted
+Archived coding,S18_archive,13,11,2,8,11
+Add Taiwan and Sweden,review_two,15,12,3,9,13
+Add grouped scales,review_three,16,13,3,9,14
+Scale-specific evidence,S19_scale,16,13,3,9,14
+Allow grouped scales,S19_plus_grouped,17,14,3,9,15
+Exclude contacts,S19_scale_without_contacts,15,12,3,9,13
+Exclude worry item,S19_scale_without_worry,15,12,3,9,13
+Exclude both,S19_scale_without_worry_or_contacts,14,11,3,9,12
+Add call centre only,S19_scale_plus_callcentre,17,14,3,9,15
+Allow mixed appraisal,S19_grouped_plus_mixed,18,15,3,9,16
+Also allow variability,S19_grouped_plus_mixed_proxy,19,16,3,9,17

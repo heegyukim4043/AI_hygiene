@@ -1,0 +1,10 @@
+stage,access,reports,assignments,direct,any,multiple
+Assignment register,All,400,669,135,131,4
+Assignment register,Passages,282,500,126,125,1
+Assignment register,On hold,118,169,9,6,3
+Fixed membership before filtering,All,62,113,40,36,4
+Fixed membership before filtering,Passages,45,86,32,31,1
+Fixed membership before filtering,On hold,17,27,8,5,3
+Retained assignments,All,62,88,37,35,2
+Retained assignments,Passages,45,63,30,30,0
+Retained assignments,On hold,17,25,7,5,2

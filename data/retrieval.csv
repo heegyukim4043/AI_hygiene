@@ -1,0 +1,9 @@
+path,rule,with_rows,automatic_without_rows,total,flagged,health_only,safety,model_set,flagged_no_wellbeing
+title_or_field,original,3,17,20,4,0,4,0,4
+title_or_field,health,8,17,25,9,5,4,5,9
+title_or_field,health_ee,11,17,28,12,8,4,8,12
+title_or_field,any,25,17,42,13,9,4,8,12
+field_only,original,3,17,20,4,0,4,0,4
+field_only,health,5,17,22,6,2,4,2,6
+field_only,health_ee,7,17,24,8,4,4,4,8
+field_only,any,12,17,29,8,4,4,4,8

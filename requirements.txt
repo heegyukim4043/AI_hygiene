@@ -1,0 +1,7 @@
+# Versions used to verify both compact and print runs. Python 3.9 to 3.12.
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+PyMuPDF==1.26.5
+fonttools==4.60.2
+Pillow==11.3.0

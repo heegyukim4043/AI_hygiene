@@ -1,0 +1,5 @@
+rule,reports,pairs,rq1,rq2,rq3,D,passage,held,D_passage,direct_RQ3_passage
+v4,62,88,39,15,34,26,45,17,18,0
+no_D_bypass,36,39,13,12,14,0,27,9,0,0
+equal_routes,41,44,13,12,19,5,27,14,0,0
+equal_routes_no_prior12,57,60,13,28,19,5,41,16,0,0
